@@ -1280,7 +1280,7 @@ html.hw:not(.dark) .downloadCard .dlIcon[style*="var(--navy)"]{background:#ff7a0
 .xmCardQ.gift .xmQBody h4{margin:4px 0 6px;font-size:19px}.xmCardQ.gift .xmQBody p{margin:0 0 10px;font-size:13.5px;color:#d6e2f0;line-height:1.45}
 @media(prefers-reduced-motion:reduce){.xmIn,.xmOpenAnim,.xmSlide,.xmShake,.xmBurst i{animation:none!important;opacity:1}.xmBurst{display:none}}
 /* ===== Weihnachts-Design ===== */
-html:not(.xm) .xmDeco,html:not(.xm) .xmGreet,html:not(.xm) .xmAdv{display:none!important}
+html:not(.xm):not(.xv) .xmDeco,html:not(.xm):not(.xv) .xmGreet,html:not(.xm):not(.xv) .xmAdv{display:none!important}
 .xm body{background:linear-gradient(180deg,#0b1a30 0,#0a1628 520px)!important}
 .xmDeco{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit}
 .xmDeco::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(150,205,255,.16),rgba(8,25,55,.28))}
@@ -1389,7 +1389,7 @@ html.xm:not(.dark) footer{color:#3c5674!important;text-shadow:0 0 6px #fff,0 0 1
 .xmSleigh{position:fixed;z-index:45;top:18%;left:0;width:230px;height:96px;pointer-events:none;background:url("weihnachten/schlitten.webp") center/contain no-repeat;opacity:0;filter:drop-shadow(0 0 12px rgba(255,210,140,.55))}
 .xmSleigh.fly{animation:xmFly 9s ease-in-out forwards}
 @keyframes xmFly{0%{opacity:0;transform:translate(-260px,50px) scale(.65)}8%{opacity:1}50%{transform:translate(42vw,-20px) scale(.9)}92%{opacity:1}100%{opacity:0;transform:translate(calc(100vw + 40px),-70px) scale(.7)}}
-html:not(.xm) .xmSleigh{display:none}
+html:not(.xm):not(.xv) .xmSleigh{display:none}
 .xm footer{color:#dbe7f5!important;text-shadow:0 1px 3px #000,0 0 10px rgba(0,0,0,.9)}
 @media(prefers-reduced-motion:reduce){.xmSleigh{display:none}.xm .card.gz3 .g3Top::after{animation:none}}
 .xmBadge{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:99px;background:rgba(215,38,61,.22);color:#ffd6db;font-size:12px;font-weight:900;white-space:nowrap}
@@ -3505,3 +3505,56 @@ html .logos:has(>img+img)>img{grid-area:1/1!important;margin:0!important}
 html .logos:has(>img+img)>img:first-child{position:relative;z-index:2;transform:translateX(-20%) scale(.96);filter:drop-shadow(1px 1px 2px rgba(0,0,0,.35))}
 html .logos:has(>img+img)>img:nth-child(2){position:relative;z-index:1;transform:translateX(24%) scale(.86)}
 html .logos:has(>img+img)>img:nth-child(n+3){display:none}
+
+/* 1.76.0: Weihnachten im Verein-Design („xv“) – Schnee und Lichterkette im Kopf, Gruß und Adventskalender flach im Vereinsstil */
+html.xv .hero .xmDeco{border-radius:0}
+html.xv .hero .xmDeco::before{background:none}
+html.xv .hero .heroTop,html.xv .hero .heroChips{position:relative;z-index:3}
+html.xv.dv.dv.dv.dv .hero::after{text-shadow:1px 0 0 rgba(242,193,78,.5),-1px 0 0 rgba(242,193,78,.5),0 1px 0 rgba(242,193,78,.5),0 -1px 0 rgba(242,193,78,.5),1px 1px 0 rgba(242,193,78,.5),-1px -1px 0 rgba(242,193,78,.5),1px -1px 0 rgba(242,193,78,.5),-1px 1px 0 rgba(242,193,78,.5)}
+html.xv .xmGreet{border-radius:8px!important;background:#b8142c!important;box-shadow:none!important}
+html.xv .xmAdv{border-radius:8px!important;background:#2b2b2b!important;border:1px solid rgba(242,193,78,.55)!important;box-shadow:none!important}
+html.xv .xmAdv .door{border-radius:6px!important}
+html.xv .xmAdv b{font-family:var(--vCond);font-weight:800;font-size:18px;letter-spacing:.03em;text-transform:uppercase}
+html.xv .xmAdvModal .matchModalTitle{font-family:var(--vCond)!important}
+html.xv .xmBadge{border-radius:4px}
+html.xv .xmBadge{background:#b8142c!important;color:#fff!important}
+html.xv .xmGreet small{color:#ffe3e7!important;opacity:1!important}
+
+/* 1.76.1: Schneehauben im Verein-Design weicher – Karten: Schnee mit auslaufenden Enden, Schatten und Tropfen statt gerader Kante; Kopf: Schneewehe läuft weich in den Seitenhintergrund über */
+html.xv .xmGreet::before,html.xv .xmAdv::before,html.xv .xmQHead::before{left:0!important;right:0!important;top:0!important;height:26px!important;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%2226%22%20viewBox%3D%220%200%20400%2026%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%22.6%22%20stop-color%3D%22%23f3f8fd%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23d6e4f2%22%2F%3E%3C%2FlinearGradient%3E%3Cfilter%20id%3D%22b%22%20x%3D%22-5%25%22%20y%3D%22-30%25%22%20width%3D%22110%25%22%20height%3D%22180%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%221.6%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cpath%20d%3D%22M0%200%20L400%200%20Q395.2%206.8%20390.4%205.5%20Q385.6%204.6%20380.8%208.1%20Q377.0%2015.8%20373.2%2012.8%20Q369.4%2010.8%20365.7%209.0%20Q361.9%2021.3%20358.2%2018.3%20Q354.5%2016.3%20350.7%209.0%20Q347.0%2012.6%20343.2%209.6%20Q339.4%207.6%20335.6%209.0%20Q328.8%2019.4%20322.0%2016.4%20Q315.2%2014.4%20308.4%209.0%20Q301.1%2016.0%20293.8%2013.0%20Q286.5%2011.0%20279.2%209.0%20Q271.8%2012.3%20264.4%209.3%20Q257.0%207.3%20249.6%209.0%20Q244.9%2018.2%20240.3%2015.2%20Q235.6%2013.2%20231.0%209.0%20Q224.2%2013.3%20217.4%2010.3%20Q210.7%208.3%20203.9%209.0%20Q197.9%2014.6%20191.8%2011.6%20Q185.7%209.6%20179.7%209.0%20Q175.9%2019.1%20172.2%2016.1%20Q168.4%2014.1%20164.7%209.0%20Q159.5%2014.2%20154.3%2011.2%20Q149.1%209.2%20143.8%209.0%20Q138.5%2014.1%20133.2%2011.1%20Q127.9%209.1%20122.6%209.0%20Q116.3%2013.7%20110.0%2010.7%20Q103.7%208.7%2097.4%209.0%20Q91.8%2018.1%2086.2%2015.1%20Q80.6%2013.1%2075.0%209.0%20Q70.4%2024.5%2065.7%2021.5%20Q61.0%2019.5%2056.4%209.0%20Q49.9%2013.1%2043.3%2010.1%20Q36.8%208.1%2030.3%209.0%20Q26.6%2016.7%2023.0%2013.7%20Q19.3%2011.7%2015.7%207.0%20Q9.9%207.7%207.8%206.7%20Q5.8%206.0%200.0%202.0%20L0%200%20Z%22%20fill%3D%22%230b2a52%22%20opacity%3D%22.28%22%20filter%3D%22url%28%23b%29%22%20transform%3D%22translate%280%202%29%22%2F%3E%3Cpath%20d%3D%22M0%200%20L400%200%20Q395.2%206.8%20390.4%205.5%20Q385.6%204.6%20380.8%208.1%20Q377.0%2015.8%20373.2%2012.8%20Q369.4%2010.8%20365.7%209.0%20Q361.9%2021.3%20358.2%2018.3%20Q354.5%2016.3%20350.7%209.0%20Q347.0%2012.6%20343.2%209.6%20Q339.4%207.6%20335.6%209.0%20Q328.8%2019.4%20322.0%2016.4%20Q315.2%2014.4%20308.4%209.0%20Q301.1%2016.0%20293.8%2013.0%20Q286.5%2011.0%20279.2%209.0%20Q271.8%2012.3%20264.4%209.3%20Q257.0%207.3%20249.6%209.0%20Q244.9%2018.2%20240.3%2015.2%20Q235.6%2013.2%20231.0%209.0%20Q224.2%2013.3%20217.4%2010.3%20Q210.7%208.3%20203.9%209.0%20Q197.9%2014.6%20191.8%2011.6%20Q185.7%209.6%20179.7%209.0%20Q175.9%2019.1%20172.2%2016.1%20Q168.4%2014.1%20164.7%209.0%20Q159.5%2014.2%20154.3%2011.2%20Q149.1%209.2%20143.8%209.0%20Q138.5%2014.1%20133.2%2011.1%20Q127.9%209.1%20122.6%209.0%20Q116.3%2013.7%20110.0%2010.7%20Q103.7%208.7%2097.4%209.0%20Q91.8%2018.1%2086.2%2015.1%20Q80.6%2013.1%2075.0%209.0%20Q70.4%2024.5%2065.7%2021.5%20Q61.0%2019.5%2056.4%209.0%20Q49.9%2013.1%2043.3%2010.1%20Q36.8%208.1%2030.3%209.0%20Q26.6%2016.7%2023.0%2013.7%20Q19.3%2011.7%2015.7%207.0%20Q9.9%207.7%207.8%206.7%20Q5.8%206.0%200.0%202.0%20L0%200%20Z%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cpath%20d%3D%22M14%202.2%20Q200%20.6%20386%202.2%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.4%22%20fill%3D%22none%22%20opacity%3D%22.9%22%2F%3E%3C%2Fsvg%3E") top/100% 100% no-repeat!important}
+html.xv.dv.dv.dv.dv.dv .hero.hero{box-shadow:none!important}
+html.xv .hero .xmCap{display:none!important}
+html.xv .hero .xmDeco::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:24px;background:linear-gradient(180deg,#ffffff 0%,#eef5fb 40%,var(--d27bg,#f5f6f8) 100%);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%2222%22%20viewBox%3D%220%200%20400%2022%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2022%20L0%209%20Q10.9%202.3%2021.8%207.5%20Q35.6%202.8%2049.5%206.3%20Q58.6%204.0%2067.7%207.0%20Q78.6%205.0%2089.4%207.9%20Q105.1%201.9%20120.8%208.6%20Q131.0%202.8%20141.2%209.5%20Q154.4%203.4%20167.6%208.7%20Q177.1%203.5%20186.6%208.4%20Q198.0%20-0.8%20209.4%209.5%20Q222.2%203.3%20235.0%209.5%20Q249.7%204.5%20264.4%207.6%20Q279.8%201.7%20295.2%209.7%20Q311.3%20-0.4%20327.3%206.5%20Q338.0%204.8%20348.8%207.7%20Q362.8%200.8%20376.8%208.0%20Q388.9%201.1%20401.0%208.3%20L400%2022%20Z%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E") bottom/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22400%22%20height%3D%2222%22%20viewBox%3D%220%200%20400%2022%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M0%2022%20L0%209%20Q10.9%202.3%2021.8%207.5%20Q35.6%202.8%2049.5%206.3%20Q58.6%204.0%2067.7%207.0%20Q78.6%205.0%2089.4%207.9%20Q105.1%201.9%20120.8%208.6%20Q131.0%202.8%20141.2%209.5%20Q154.4%203.4%20167.6%208.7%20Q177.1%203.5%20186.6%208.4%20Q198.0%20-0.8%20209.4%209.5%20Q222.2%203.3%20235.0%209.5%20Q249.7%204.5%20264.4%207.6%20Q279.8%201.7%20295.2%209.7%20Q311.3%20-0.4%20327.3%206.5%20Q338.0%204.8%20348.8%207.7%20Q362.8%200.8%20376.8%208.0%20Q388.9%201.1%20401.0%208.3%20L400%2022%20Z%22%20fill%3D%22%23000%22%2F%3E%3C%2Fsvg%3E") bottom/100% 100% no-repeat}
+html.xv.dark .hero .xmDeco::after{background:linear-gradient(180deg,#e9f1f9 0%,#9fb0c2 35%,var(--d27bg,#151515) 100%)}
+html.xv.dv.dv.dv.dv.dv .hero.hero{padding-bottom:30px!important}
+/* 1.76.2: Weihnachten im Verein-Design – kein Schlitten mehr, dafür Schneefall über allen Seiten */
+html.xv .xmSleigh{display:none!important}
+html.xv .xmGreet::after{display:none!important}
+html.xv .xmGreet>span{padding-right:0!important}
+#xvSnow{display:none}
+html.xv #xvSnow{display:block;position:fixed;inset:0;z-index:40;pointer-events:none;overflow:hidden}
+html.xv #xvSnow i{position:absolute;top:-12px;border-radius:50%;background:#fff;box-shadow:0 0 3px rgba(120,160,205,.55);animation:xvFall linear infinite;will-change:transform}
+html.xv:not(.dark) #xvSnow i{background:#c9dbee;box-shadow:0 0 2px rgba(80,120,170,.35)}
+@keyframes xvFall{0%{transform:translate3d(0,-2vh,0)}50%{transform:translate3d(var(--dx),50vh,0)}100%{transform:translate3d(calc(var(--dx) * -.5),104vh,0)}}
+@media(prefers-reduced-motion:reduce){html.xv #xvSnow{display:none}}
+html.xv .xmAdv{border:0!important;outline:0!important}
+html.xv #vIntro .viGhost{text-shadow:1px 0 0 rgba(242,193,78,.5),-1px 0 0 rgba(242,193,78,.5),0 1px 0 rgba(242,193,78,.5),0 -1px 0 rgba(242,193,78,.5),1px 1px 0 rgba(242,193,78,.5),-1px -1px 0 rgba(242,193,78,.5),1px -1px 0 rgba(242,193,78,.5),-1px 1px 0 rgba(242,193,78,.5)}
+html.xv #vIntro .viLogo{width:min(40vw,176px);margin-left:calc(min(40vw,176px) / -2)}
+
+/* 1.76.5: Kacheln im Verein-Design mit etwas stärkerem Rahmen (Variante B: 1,5 px, etwas dunkler) */
+html.dv.dv.dv.dv.dv.dv .card.gz3,html.dv.dv.dv.dv.dv.dv .card.g3Hero,html.dv.dv.dv.dv.dv.dv .downloadCard,html.dv.dv.dv.dv.dv.dv .infoCard,html.dv.dv.dv.dv.dv.dv .opponentCard,html.dv.dv.dv.dv.dv.dv .sbCard,html.dv.dv.dv.dv.dv.dv .teamCard,html.dv.dv.dv.dv.dv.dv .card.lrCard,html.dv.dv.dv.dv.dv.dv .fbHome,html.dv.dv.dv.dv.dv.dv .ht27Row,html.dv.dv.dv.dv.dv.dv .stGrp,html.dv.dv.dv.dv.dv.dv .inTeam,html.dv.dv.dv.dv.dv.dv .card{border-width:1.5px!important;border-style:solid!important;border-color:#cbd2da!important}
+html.dark.dv.dv.dv.dv.dv.dv .card.gz3,html.dark.dv.dv.dv.dv.dv.dv .card.g3Hero,html.dark.dv.dv.dv.dv.dv.dv .downloadCard,html.dark.dv.dv.dv.dv.dv.dv .infoCard,html.dark.dv.dv.dv.dv.dv.dv .opponentCard,html.dark.dv.dv.dv.dv.dv.dv .sbCard,html.dark.dv.dv.dv.dv.dv.dv .teamCard,html.dark.dv.dv.dv.dv.dv.dv .card.lrCard,html.dark.dv.dv.dv.dv.dv.dv .fbHome,html.dark.dv.dv.dv.dv.dv.dv .ht27Row,html.dark.dv.dv.dv.dv.dv.dv .stGrp,html.dark.dv.dv.dv.dv.dv.dv .inTeam,html.dark.dv.dv.dv.dv.dv.dv .card{border-color:#3d3d3d!important}
+/* 1.76.6: Abschnitts-Überschriften auf allen Seiten einheitlich – groß, schmale Großschrift, blau mit blauem Strich (Start, Spielplan-Monate, Bilanz, Downloads, Einstellungen) */
+html.dv.dv.dv.dv.dv #homeView .vSec,html.dv.dv.dv.dv.dv #homeView .ht27Head b,html.dv.dv.dv.dv.dv #statsView .sbSec>h4,html.dv.dv.dv.dv.dv .month,html.dv.dv.dv.dv.dv .stGT,html.dv.dv.dv.dv.dv #downloadsView .dlTitle{
+  display:flex!important;align-items:center;gap:10px;font-family:var(--vCond)!important;font-weight:800!important;font-size:22px!important;line-height:1.05!important;letter-spacing:.03em!important;text-transform:uppercase!important;color:var(--vAcc)!important}
+html.dv.dv.dv.dv.dv #homeView .vSec::before,html.dv.dv.dv.dv.dv #homeView .ht27Head b::before,html.dv.dv.dv.dv.dv #statsView .sbSec>h4::before,html.dv.dv.dv.dv.dv .month::before,html.dv.dv.dv.dv.dv .stGT::before,html.dv.dv.dv.dv.dv #downloadsView .dlTitle::before{
+  content:""!important;display:block!important;width:22px!important;height:4px!important;background:var(--vAcc)!important;flex:none;border-radius:0!important}
+html.dark.dv.dv.dv.dv.dv #homeView .vSec,html.dark.dv.dv.dv.dv.dv #homeView .ht27Head b,html.dark.dv.dv.dv.dv.dv #statsView .sbSec>h4,html.dark.dv.dv.dv.dv.dv .month,html.dark.dv.dv.dv.dv.dv .stGT,html.dark.dv.dv.dv.dv.dv #downloadsView .dlTitle{color:#4ea8ff!important}
+html.dark.dv.dv.dv.dv.dv #homeView .vSec::before,html.dark.dv.dv.dv.dv.dv #homeView .ht27Head b::before,html.dark.dv.dv.dv.dv.dv #statsView .sbSec>h4::before,html.dark.dv.dv.dv.dv.dv .month::before,html.dark.dv.dv.dv.dv.dv .stGT::before,html.dark.dv.dv.dv.dv.dv #downloadsView .dlTitle::before{background:#4ea8ff!important}
+html.dv.dv.dv.dv.dv .month{margin:26px 0 10px!important}
+html.dv.dv.dv.dv.dv .stGT{margin:24px 0 8px!important}
+html.dv.dv.dv.dv.dv #downloadsView .dlTitle{margin-bottom:6px!important}
+html.dv.dv.dv.dv.dv #downloadsView .dlTitle>svg,html.dv.dv.dv.dv.dv #downloadsView .dlTitle>.dlTIcon,html.dv.dv.dv.dv.dv #downloadsView .dlTitle>img{display:none!important}
+/* 2.0.1: gemeinsames SpG-Logo auch in Ansichten, die Logos sonst fest ausrichten (z. B. kompakte Zeilen im Spielplan) */
+html .logos:has(>img+img)>img:first-child,html.dv.dv.dv.dv #gamesList#gamesList .card.gz3 .gcSide .logos:has(>img+img)>img:first-child{transform:translateX(-20%) scale(.96)!important;position:relative!important;z-index:2!important}
+html .logos:has(>img+img)>img:nth-child(2),html.dv.dv.dv.dv #gamesList#gamesList .card.gz3 .gcSide .logos:has(>img+img)>img:nth-child(2){transform:translateX(24%) scale(.86)!important;position:relative!important;z-index:1!important}

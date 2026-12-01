@@ -8,6 +8,18 @@ Die Stände von 1.9.1.66 bis 1.9.1.140 hießen ursprünglich alle „1.9.1“ un
 
 | Neue Version | Alte Bezeichnung | Datum | Art |
 |---|---|---|---|
+| 2.0.3.327 | – (nur Test) | 27.11.2026 | Weihnachtssymbole: Mützen passend gesetzt |
+| 2.0.2.326 | – (nur Test) | 27.11.2026 | Weihnachtliche Benachrichtigungs-Symbole |
+| 2.0.1.325 | – (nur Test) | 27.11.2026 | SpG-Logo im Spielplan versetzt |
+| 2.0.0.324 | – (nur Test) | 27.11.2026 | Version 2.0 – Vereinsdesign |
+| 1.76.6.323 | – (nur Test) | 27.11.2026 | Abschnitts-Überschriften blau auf allen Seiten |
+| 1.76.5.322 | – (nur Test) | 27.11.2026 | Kacheln mit stärkerem Rahmen |
+| 1.76.4.321 | – (nur Test) | 27.11.2026 | Intro zur Weihnachtszeit mit Weihnachtslogo |
+| 1.76.3.320 | – (nur Test) | 27.11.2026 | Adventskalender-Karte ohne Rahmen |
+| 1.76.2.319 | – (nur Test) | 27.11.2026 | Weihnachten: Schneefall statt Schlitten |
+| 1.76.1.318 | – (nur Test) | 27.11.2026 | Weihnachten: weichere Schneehauben |
+| 1.76.0.317 | – (nur Test) | 27.11.2026 | Vereinsdesign für alle, Weihnachten im Vereinsdesign |
+| 1.75.2.316 | – (nur Test) | 27.11.2026 | Admin: App-Statistik entfernt |
 | 1.75.1.315 | – (nur Test) | 27.11.2026 | Gemeinsames SpG-Logo auch im aktuellen Design |
 | 1.75.0.314 | – (nur Test) | 27.11.2026 | Spielgemeinschaften: ein gemeinsames Logo |
 | 1.74.6.313 | – (nur Test) | 27.11.2026 | Logo Dinslaken in besserer Qualität |

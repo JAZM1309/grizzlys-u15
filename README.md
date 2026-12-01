@@ -50,6 +50,18 @@ Letzte Stände (vollständige Liste und ältere Versionen: `README-ARCHIV.md`):
 
 | Neue Version | Alte Bezeichnung | Datum | Art |
 |---|---|---|---|
+| 2.0.3.327 | – (nur Test) | 27.11.2026 | Weihnachtssymbole: Mützen passend gesetzt |
+| 2.0.2.326 | – (nur Test) | 27.11.2026 | Weihnachtliche Benachrichtigungs-Symbole |
+| 2.0.1.325 | – (nur Test) | 27.11.2026 | SpG-Logo im Spielplan versetzt |
+| 2.0.0.324 | – (nur Test) | 27.11.2026 | Version 2.0 – Vereinsdesign |
+| 1.76.6.323 | – (nur Test) | 27.11.2026 | Abschnitts-Überschriften blau auf allen Seiten |
+| 1.76.5.322 | – (nur Test) | 27.11.2026 | Kacheln mit stärkerem Rahmen |
+| 1.76.4.321 | – (nur Test) | 27.11.2026 | Intro zur Weihnachtszeit mit Weihnachtslogo |
+| 1.76.3.320 | – (nur Test) | 27.11.2026 | Adventskalender-Karte ohne Rahmen |
+| 1.76.2.319 | – (nur Test) | 27.11.2026 | Weihnachten: Schneefall statt Schlitten |
+| 1.76.1.318 | – (nur Test) | 27.11.2026 | Weihnachten: weichere Schneehauben |
+| 1.76.0.317 | – (nur Test) | 27.11.2026 | Vereinsdesign für alle, Weihnachten im Vereinsdesign |
+| 1.75.2.316 | – (nur Test) | 27.11.2026 | Admin: App-Statistik entfernt |
 | 1.75.1.315 | – (nur Test) | 27.11.2026 | Gemeinsames SpG-Logo auch im aktuellen Design |
 | 1.75.0.314 | – (nur Test) | 27.11.2026 | Spielgemeinschaften: ein gemeinsames Logo |
 | 1.74.6.313 | – (nur Test) | 27.11.2026 | Logo Dinslaken in besserer Qualität |
@@ -178,6 +190,57 @@ Letzte Stände (vollständige Liste und ältere Versionen: `README-ARCHIV.md`):
 | 1.36.0.186 | – (nur Test) | 12.11.2026 | Neue Funktion (U13, Young Grizzlys) |
 | 1.35.0.185 | – (nur Test) | 12.11.2026 | Neue Funktion |
 | 1.34.1.184 | – (nur Test) | 12.11.2026 | Kleine Ergänzung |
+
+## Version 2.0.3
+
+- Weihnachtssymbole für Benachrichtigungen neu: Mütze jeweils auf dem Kopf des Bären (Größe und Neigung an den Kopf angepasst, Motiv dafür leicht verkleinert, damit die Mütze nicht abgeschnitten wird); beim Puck-Symbol sitzt sie auf dem Bären im Logo.
+
+## Version 2.0.2
+
+- Benachrichtigungen vom 1.12. bis 6.1. mit Weihnachtssymbolen (Mütze): allgemein Puck mit Mütze, Ergebnis, Spiel-Erinnerung und Bug-Meldung jeweils mit Mütze auf dem Bären (`grizzlys-xmas-*.png`, Umschaltung in `sw.js`). Die Symbole werden von der Live-Adresse geladen und erscheinen daher erst nach „Live gehen“.
+
+## Version 2.0.1
+
+- Fehler behoben: In den kompakten Spielplan-Zeilen lagen die Logos von Spielgemeinschaften genau übereinander (eine Regel setzte `transform:none`). Jetzt auch dort versetzt wie überall.
+
+## Version 2.0.0
+
+- **Version 2.0:** Mit dem Vereinsdesign für alle springt die Hauptversion auf 2 (vorher 1.76.x). Inhaltlich wie 1.76.6. Der Eintrag in „Neu in der App“ trägt jetzt die Version 2.0.0.324.
+
+## Version 1.76.6
+
+- Verein-Design: Abschnitts-Überschriften einheitlich groß (22 px, schmale Großschrift) in Vereinsblau mit blauem Strich – Startseite (Weitere Spiele, Letzte Ergebnisse, Mannschaften), Spielplan (Monate), Bilanz (Heim und Auswärts, Auffälliges, Meilensteine), Downloads (Kartentitel, Symbol davor entfällt), Einstellungen (Für mich, Aussehen, App, Mitmachen). Im Dunkelmodus helleres Blau #4ea8ff.
+
+## Version 1.76.5
+
+- Verein-Design: Kacheln (Spielkarten, Ergebnisse, Mannschaften, Gegner, Downloads, Info, Einstellungen, Bilanz) mit Rahmen 1,5 px in #cbd2da (dunkel #3d3d3d) statt 1 px sehr hell. Knöpfe und Chips unverändert.
+
+## Version 1.76.4
+
+- Intro im Verein-Design zur Weihnachtszeit (`xv`): Logo mit Weihnachtsmütze (`christmas-logo-gross.png`, etwas größer), Strichschrift golden wie im Kopf.
+
+## Version 1.76.3
+
+- Weihnachten im Verein-Design: Karte „Adventskalender“ ohne goldenen Rahmen.
+
+## Version 1.76.2
+
+- Weihnachten im Verein-Design: Schlitten entfällt (fliegender Schlitten und Schlitten im Gruß). Dafür leiser Schneefall über allen Seiten (`#xvSnow`, 46 Flocken, im Hellen hellblau, im Dunklen weiß; aus bei „Bewegung reduzieren“).
+
+## Version 1.76.1
+
+- Weihnachten im Verein-Design: Schneehauben auf Gruß und Adventskalender mit auslaufenden Enden, Tropfen und leichtem Schatten statt gerader Streifen. Schneewehe am Kopf läuft weich in den Seitenhintergrund über (Verlauf bis `--d27bg`, ohne Schatten unter dem Kopf); Kopf unten etwas höher, damit der Saison-Chip frei bleibt.
+
+## Version 1.76.0
+
+- **Vereinsdesign für alle** (vorher Vorschau): `html.dv` ist Standard, `grizzlysD27=off` nur noch als Notschalter im Admin-Bereich („Altes Design“, nur auf dem Gerät).
+- **Weihnachten im Vereinsdesign** (Klasse `xv` statt `xm`, 1.12.–6.1.): Schnee und Lichterkette im Kopf, Strichschrift golden, Weihnachtslogo, Gruß und Adventskalender flach im Vereinsstil, Schlitten, Plakette „Letztes Spiel“. `xmOn()` bündelt xm/xv; ein MutationObserver setzt im Verein-Design xm→xv und entfernt hw (auch für die Lesbarkeitsprüfung).
+- Eintrag in „Neu in der App“ (Version 1.76.0.317).
+- Nicht enthalten: neue App-Icons (liegen in img/icons-2027, werden von „Live gehen“ nicht übernommen), Helferdienste (bleiben Test).
+
+## Version 1.75.2
+
+- Admin-Bereich › Technik: App-Statistik entfernt (Eintrag, Fenster, Lade-Code). Die Cloud Function `getAnalyticsDashboard` entfällt und wird beim nächsten Deploy gelöscht (`--force`). Auswertung künftig direkt in der Google-Analytics-App. Das Paket `@google-analytics/data` bleibt vorerst in `functions/package.json` (passend zur package-lock) und kann beim Aufräumen im Sommer entfernt werden.
 
 ## Version 1.75.1
 
