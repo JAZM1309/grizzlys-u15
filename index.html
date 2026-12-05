@@ -138,6 +138,9 @@ if(HT.classList.contains("dv")){cv.remove();(function(){
       d.querySelector(".viGames").innerHTML=gd.map(function(g){return '<div><b>'+E(g.home)+'</b> <em>vs</em> <b>'+E(g.away)+'</b><small>'+(gd.length>1?E(g.team)+" · "+E(g.time)+" Uhr · ":"")+E(g.place)+'</small></div>'}).join("");
       try{navigator.vibrate&&navigator.vibrate([40,30,90])}catch(e){}}
     d.classList.remove("viWait");setTimeout(end,ms);};
+  window.vIntroUpdate=function(gd){if(done||!started||!gd||!gd.length||!d.classList.contains("viGd"))return;
+   d.querySelector(".viTitle").textContent=gd.length===1?gd[0].team+" · "+gd[0].time+" Uhr":gd.length+" Spiele heute";
+   d.querySelector(".viGames").innerHTML=gd.map(function(g){return '<div><b>'+E(g.home)+'</b> <em>vs</em> <b>'+E(g.away)+'</b><small>'+(gd.length>1?E(g.team)+" · "+E(g.time)+" Uhr · ":"")+E(g.place)+'</small></div>'}).join("")};
   d.addEventListener("click",end);d.addEventListener("touchstart",end,{passive:true});
   setTimeout(function(){window.vIntroStart(null)},900);
   setTimeout(function(){if(!done){done=true;HT.classList.remove("intro");if(d.parentNode)d.remove()}},5200);
